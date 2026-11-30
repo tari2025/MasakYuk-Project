@@ -1,0 +1,25 @@
+{
+  "name": "masakyuk-project",
+  "version": "1.0.0",
+  "description": "MasakYuk - Platform Resep Masakan & AI Asisten Kuliner (PostgreSQL)",
+  "type": "module",
+  "scripts": {
+    "install:all": "npm install && npm --prefix backend install && npm --prefix frontend install",
+    "dev": "concurrently -n \"BACKEND,FRONTEND\" -c \"blue,green\" \"npm --prefix backend run dev\" \"npm --prefix frontend run dev\"",
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build:frontend": "npm --prefix frontend run build",
+    "build": "npm --prefix frontend run build",
+    "db:init": "npm --prefix backend run db:init",
+    "start": "npm --prefix backend run start",
+    "test": "npm --prefix backend run test",
+    "test:run": "npm --prefix backend run test:run",
+    "test:coverage": "npm --prefix backend run test:coverage"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.5"
+  },
+  "dependencies": {
+    "pg": "^8.13.1"
+  }
+}
